@@ -37,7 +37,7 @@ The entire app will revolve around user-based answers after being presented a se
 ### Technical
 
 #### Screens
-* A check in home screen screen, a calendar screen, a to-do list screen, a daily exercise screen, a settings screen, and a donation screen.
+* A check in home screen screen, a calendar screen, a to-do list screen, a daily exercise screen, a settings screen, an idea screen, and a donation screen.
 
 #### External services
 * No external services other than realm.
