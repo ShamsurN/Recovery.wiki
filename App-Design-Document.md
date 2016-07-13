@@ -22,13 +22,13 @@ Welcome to the Recovery wiki!
 ### App Design
 
 #### Objective
-[The primary goal of Recovery is to assist users in ending their addiction, be it recreational substances, pornography, or anything else that has a detrimental effect in their life by tracking their abstinence from said drugs via the app's calendar and check-in system]
+The primary goal of Recovery is to assist users in ending their addiction, be it recreational substances, pornography, or anything else that has a detrimental effect in their life by tracking their abstinence from said drugs via the app's calendar and check-in system--with then you can use in-app features to track your progress done the entire day.
 
 #### Audience
-[Recovery is an app open to all of those who suffer from any psychological/physiological addiction, with age demographic soaring from 50+ down to adolescents who seek to make changes in their lives.]
+Recovery is an app open to all of those who suffer from any psychological/physiological addiction, with age demographic soaring from 50+ down to adolescents who seek to make changes in their lives.
 
 #### Experience
-[The entire app will revolve around user-based answers after being presented a series of questions at the end of the day. There after checking in, users would be able to see how long their "streak" was, as well as other streaks apart from drug use, such as amount of exercise reported.]
+The entire app will revolve around user-based answers after being presented a series of questions at the end of the day. There after checking in, users would be able to see how long their "streak" was, as well as other streaks apart from drug use, such as amount of exercise reported.
 
 [Back to top ^](#)
 
@@ -37,10 +37,10 @@ Welcome to the Recovery wiki!
 ### Technical
 
 #### Screens
-* [Check in screen, calendar screen, daily exercise screen, donation]
+* A check in home screen screen, a calendar screen, a to-do list screen, a daily exercise screen, a settings screen, and a donation screen.
 
 #### External services
-* [No external services]
+* No external services other than realm.
 
 #### Views, View Controllers, and other Classes
 * Views
@@ -51,7 +51,7 @@ Welcome to the Recovery wiki!
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* Parse will not be used.
 
 [Back to top ^](#)
 
