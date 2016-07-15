@@ -37,21 +37,21 @@ The entire app will revolve around user-based answers after being presented a se
 ### Technical
 
 #### Screens
-* A check in home screen screen, a calendar screen, a to-do list screen, a daily exercise screen, a settings screen, an idea screen, and a donation screen.
+* A check in home screen screen, a calendar screen, a to-do list screen, a check in exercise screen, a check in meditation screen, and a settings screen.
 
 #### External services
 * No external services other than realm.
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Same amount of views as screens + check in questions (estimated 3) + temperature + days since streak began.
 * View Controllers
-  * [list all view controllers you will need]
+  * checkInHomeViewController, checkInExeceriseViewController, checkInMeditateViewController, weatherViewController, toDoViewController, calendarViewControler, settingsViewController
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* Parse will not be used.
+* Parse will not be used; persistent data will be used.
 
 [Back to top ^](#)
 
@@ -62,24 +62,24 @@ The entire app will revolve around user-based answers after being presented a se
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Plan out all the features
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Finish the UI, have the check in screens and streak counter, put the weather and settings views on hold
 
 #### Week 3
-* [goals for the week]
+* Add a weather and setting views
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* do whatever the fuck i missed out
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Make it more sexy
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* make an app dev account with apple, put app in the app store, tell all my friends
 
 [Back to top ^](#)
