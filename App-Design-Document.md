@@ -72,7 +72,7 @@ _finishing a usable build_
 * Add a weather and setting views
 
 #### Week 4
-* do whatever the fuck i missed out
+* do whatever i missed out on
 
 #### Week 5
 _starting the polish_
