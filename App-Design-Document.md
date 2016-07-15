@@ -44,14 +44,14 @@ The entire app will revolve around user-based answers after being presented a se
 
 #### Views, View Controllers, and other Classes
 * Views
-  * Same amount of views as screens + check in questions (estimated 3) + temperature + days since streak began.
+  * Main check in view, name view, date view, calendar view, exercise check in view, meditation check in view, to do list view, change colors view, disable ads view
 * View Controllers
-  * checkInHomeViewController, checkInExeceriseViewController, checkInMeditateViewController, weatherViewController, toDoViewController, calendarViewControler, settingsViewController
+  * checkInHomeViewController, checkInExeceriseViewController, checkInMeditateViewController, temperatureViewController, toDoViewController, calendarViewControler, settingsViewController
 * Other Classes
-  * [list any other classes you will need]
+  * 
 
 #### Data models
-* Parse will not be used; persistent data will be used.
+* Realm data models
 
 [Back to top ^](#)
 
@@ -66,17 +66,17 @@ _planing your app_
 
 #### Week 2
 _finishing a usable build_
-* Finish the UI, have the check in screens and streak counter, put the weather and settings views on hold
+* Finish the UI, have the check in screens and streak counter, put the weather and settings views on hold until week 3
 
 #### Week 3
-* Add a weather and setting views
+* Add a temperature view and and a settings screen
 
 #### Week 4
 * do whatever i missed out on
 
 #### Week 5
 _starting the polish_
-* Make it more sexy
+* Make it look good
 
 #### Week 6
 _submitting to the App Store_
